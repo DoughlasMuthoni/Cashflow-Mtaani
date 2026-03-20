@@ -1,0 +1,23 @@
+{
+  "recentMemorySize": 6,
+  "monthPressureScale": {
+    "1": 1.0,
+    "2": 1.08,
+    "3": 1.18,
+    "4": 1.28,
+    "5": 1.4
+  },
+  "rarityWeights": {
+    "common": 1.0,
+    "uncommon": 0.55,
+    "rare": 0.25
+  },
+  "tagWeightsBase": {
+    "pressure": 1.0,
+    "hustle": 1.0,
+    "debt": 1.0,
+    "save": 1.0,
+    "social": 1.0,
+    "growth": 1.0
+  }
+}
